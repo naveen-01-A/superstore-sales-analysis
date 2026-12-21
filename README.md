@@ -25,7 +25,7 @@ The project uses the Sample Superstore Dataset, which contains information about
 
 ## 📊 Dashboard Preview
 
-![Superstore Sales Dashboard](dashboard_screenshot.png)
+![Superstore Sales Dashboard](dashboard_screenshot.png.png)
 
 ## 📈 Key Performance Indicators (KPIs)
 - Total Sales: 2.30M
