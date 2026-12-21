@@ -26,12 +26,6 @@ The project uses the Sample Superstore Dataset, which contains information about
 ## 📊 Dashboard Preview
 
 ![Superstore Sales Dashboard](dashboard_screenshot.png.png)
-
-# Superstore Sales Analysis Dashboard
-
-## Dashboard Preview
-
-![Superstore Dashboard](dashboard_screenshot.png)
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ## Tools Used
 - Power BI
