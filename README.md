@@ -27,6 +27,30 @@ The project uses the Sample Superstore Dataset, which contains information about
 
 ![Superstore Sales Dashboard](dashboard_screenshot.png.png)
 
+# Superstore Sales Analysis Dashboard
+
+## Dashboard Preview
+
+![Superstore Dashboard](dashboard_screenshot.png)
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+## Tools Used
+- Power BI
+- Sample Superstore Dataset
+
+## KPIs
+- Total Sales
+- Total Orders
+- Total Quantity
+- Total Profit
+
+## Analysis
+- Sales by Category
+- Sales by Region
+- Sales by Sub-Category
+- Monthly Sales Trend
+- Sales by State
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 ## 📈 Key Performance Indicators (KPIs)
 - Total Sales: 2.30M
 - Total Orders: 5.009K
